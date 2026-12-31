@@ -3,12 +3,30 @@
   "version": "1.0.0",
   "description": "A receipt of what you typed to your coding agents. Runs on your computer.",
   "type": "module",
-  "bin": { "prompt-receipt": "index.mjs" },
-  "files": ["index.mjs", "page.mjs"],
-  "scripts": { "test": "node test.mjs" },
-  "engines": { "node": ">=18.3" },
-  "keywords": ["claude-code", "codex", "coding-agents", "receipt", "wrapped"],
+  "bin": {
+    "prompt-receipt": "index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "page.mjs"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "engines": {
+    "node": ">=18.3"
+  },
+  "keywords": [
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "receipt",
+    "wrapped"
+  ],
   "author": "Mohak Bajaj",
   "license": "MIT",
-  "repository": "github:MohakBajaj/prompt-receipt"
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MohakBajaj/prompt-receipt.git"
+  }
 }
